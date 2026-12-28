@@ -30,5 +30,5 @@ putla [white]this is a white text[/white] while this is the default color text. 
 
 ### example 2, background color mixed with regular coloring
 ```batchfile
-putla [black bg=white]this one has black text with white background.[/bg] [magenta background=yellow]you'll get the point.[/background] [cyan]now for the normal colors.[/cyan] don't forget the default color!
+putla [black bg=white]this one has black text with white background.[/bg] [magenta background=yellow]you'll get the point.[/background] [cyan]now for the text without background color.[/cyan] don't forget the default color!
 ```
